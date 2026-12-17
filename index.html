@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10111a">
+  <title>CINEMA ROOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="logo">▣</span><div><b>CINEMA ROOM</b><small>WATCH TOGETHER · ANYWHERE</small></div></div>
+      <span class="status"><i></i> Локальный режим</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">ВАША КИНОКОМНАТА</p>
+      <h1>Фильмы лучше<br><span>смотреть вместе.</span></h1>
+      <p class="muted">Выбери видео на своём телефоне и подготовь комнату для совместного просмотра.</p>
+    </section>
+
+    <section class="player-card">
+      <div class="player-head"><b>Плеер</b><span id="fileState">Видео не выбрано</span></div>
+      <div class="screen" id="screen">
+        <video id="video" playsinline controls></video>
+        <div class="empty" id="empty">
+          <div class="film-icon">▶</div>
+          <b>Твоя большая премьера начинается здесь</b>
+          <span>Выбери видео из галереи телефона</span>
+        </div>
+      </div>
+      <div class="actions">
+        <label class="primary-btn">Выбрать видео<input id="filePicker" type="file" accept="video/*"></label>
+        <button class="secondary-btn" id="playBtn">▶ Воспроизвести</button>
+      </div>
+      <p class="hint">Сейчас работает только локальный предпросмотр на этом устройстве. Передача другу появится после подключения WebRTC-сервера.</p>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <div class="panel-title"><span>◉</span> Комната</div>
+        <p class="muted">Комнаты и приглашения будут подключены на следующем этапе.</p>
+        <button class="wide-btn" disabled>Создать комнату</button>
+      </article>
+      <article class="panel">
+        <div class="panel-title"><span>▤</span> Чат</div>
+        <div class="chat-placeholder">Сообщения появятся здесь</div>
+        <div class="chat-compose"><input placeholder="Написать сообщение…" disabled><button disabled>➤</button></div>
+      </article>
+    </section>
+
+    <footer> CINEMA ROOM <span>·</span> MVP 0.1 · ПРОТОТИП</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
